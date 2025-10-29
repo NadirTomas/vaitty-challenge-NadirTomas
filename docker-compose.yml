@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: rapihogar
+      POSTGRES_PASSWORD: rapihogar123
+      POSTGRES_DB: rapihogar_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: "on-failure"
+  nginx:
+    build: ./nginx
+    ports:
+      - 80:80
+    depends_on:
+      - web
+    restart: "on-failure"
+  web:
+    build: .
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - .:/code
+    ports:
+      - "8000:8000"
+    expose:
+      - 8000
+    depends_on:
+      - db
+    environment:
+      - POSTGRES_USER=rapihogar
+      - POSTGRES_PASSWORD=rapihogar123
+      - POSTGRES_DB=rapihogar_db
+      - POSTGRES_HOST=db
+
+volumes:
+  postgres_data:
+

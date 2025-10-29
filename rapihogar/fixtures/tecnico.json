@@ -1,0 +1,133 @@
+[
+{
+    "model": "rapihogar.user",
+    "pk": 10,
+    "fields": {
+        "password": "pbkdf2_sha256$260000$OMHOBwTqxS4Xd94ENRntnP$+vpR9CBoQbR6yGlBAAc+U8vS24AK8NjKN4bGbjxmqKw=",
+        "last_login": null,
+        "is_superuser": false,
+        "email": "daniel.larusso@rapihogar.com",
+        "username": "larusso",
+        "is_staff": false,
+        "is_active": true,
+        "whatsapp_phone": "+54123456789",
+        "last_name": "Larusso",
+        "first_name": "Daniel",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "rapihogar.user",
+    "pk": 11,
+    "fields": {
+        "password": "pbkdf2_sha256$260000$OMHOBwTqxS4Xd94ENRntnP$+vpR9CBoQbR6yGlBAAc+U8vS24AK8NjKN4bGbjxmqKw=",
+        "last_login": null,
+        "is_superuser": false,
+        "email": "maria.gonzalez@rapihogar.com",
+        "username": "mgonzalez",
+        "is_staff": false,
+        "is_active": true,
+        "whatsapp_phone": "+54123456790",
+        "last_name": "Gonzalez",
+        "first_name": "Maria",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "rapihogar.user",
+    "pk": 12,
+    "fields": {
+        "password": "pbkdf2_sha256$260000$OMHOBwTqxS4Xd94ENRntnP$+vpR9CBoQbR6yGlBAAc+U8vS24AK8NjKN4bGbjxmqKw=",
+        "last_login": null,
+        "is_superuser": false,
+        "email": "carlos.martinez@rapihogar.com",
+        "username": "cmartinez",
+        "is_staff": false,
+        "is_active": true,
+        "whatsapp_phone": "+54123456791",
+        "last_name": "Martinez",
+        "first_name": "Carlos",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "rapihogar.user",
+    "pk": 13,
+    "fields": {
+        "password": "pbkdf2_sha256$260000$OMHOBwTqxS4Xd94ENRntnP$+vpR9CBoQbR6yGlBAAc+U8vS24AK8NjKN4bGbjxmqKw=",
+        "last_login": null,
+        "is_superuser": false,
+        "email": "laura.rodriguez@rapihogar.com",
+        "username": "lrodriguez",
+        "is_staff": false,
+        "is_active": true,
+        "whatsapp_phone": "+54123456792",
+        "last_name": "Rodriguez",
+        "first_name": "Laura",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "rapihogar.user",
+    "pk": 14,
+    "fields": {
+        "password": "pbkdf2_sha256$260000$OMHOBwTqxS4Xd94ENRntnP$+vpR9CBoQbR6yGlBAAc+U8vS24AK8NjKN4bGbjxmqKw=",
+        "last_login": null,
+        "is_superuser": false,
+        "email": "juan.perez@rapihogar.com",
+        "username": "jperez",
+        "is_staff": false,
+        "is_active": true,
+        "whatsapp_phone": "+54123456793",
+        "last_name": "Perez",
+        "first_name": "Juan",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "rapihogar.tecnico",
+    "pk": 1,
+    "fields": {
+        "user": 10,
+        "speciality": "Electricidad"
+    }
+},
+{
+    "model": "rapihogar.tecnico",
+    "pk": 2,
+    "fields": {
+        "user": 11,
+        "speciality": "Plomería"
+    }
+},
+{
+    "model": "rapihogar.tecnico",
+    "pk": 3,
+    "fields": {
+        "user": 12,
+        "speciality": "Gas"
+    }
+},
+{
+    "model": "rapihogar.tecnico",
+    "pk": 4,
+    "fields": {
+        "user": 13,
+        "speciality": "Carpintería"
+    }
+},
+{
+    "model": "rapihogar.tecnico",
+    "pk": 5,
+    "fields": {
+        "user": 14,
+        "speciality": "Pintura"
+    }
+}
+]
+
